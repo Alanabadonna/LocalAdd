@@ -1,0 +1,6 @@
+This is LocalAdd repository.
+It helps me practice my pull command
+and fetch command.
+
+I'm not quite sure that I've
+got the hang of this yet.
